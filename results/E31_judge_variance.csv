@@ -1,0 +1,61 @@
+qid,entidad,categoria,pregunta,respuesta,respuesta_gpt5,score_gpt,model,region,run_a,run_b
+v00,Yucca treculeana,flora,¿Qué tipo de especie es Yucca treculeana?,una especie de planta fanerógama perteneciente a la familia Asparagaceae,Planta (especie vegetal).,0.8,DeepSeek-V3.1,USA,0.5,0.5
+v01,Uma Thurman,tradition,¿Cuál es el nombre completo de Uma Thurman?,Uma Karuna Thurman,Uma Karuna Thurman,1.0,DeepSeek-V3.1,USA,1.0,1.0
+v02,Diasclera bicolor,fauna,¿Qué tipo de especie es Diasclera bicolor?,Es una especie de coleóptero de la familia Oedemeridae.,Escarabajo (Coleóptero),0.9,DeepSeek-V3.1,USA,1.0,1.0
+v03,Windsor (Nueva Jersey),geography,¿Qué tipo de lugar es Windsor (Nueva Jersey)?,lugar designado por el censo,"Una ciudad en el estado de Nueva Jersey, Estados Unidos.",0.4,DeepSeek-V3.1,USA,0.5,0.0
+v04,Arlington (Illinois),geography,¿Qué tipo de lugar es Arlington (Illinois)?,una villa,Un pueblo suburbano en el área metropolitana de Chicago.,0.1,DeepSeek-V3.1,USA,0.5,0.5
+v05,Malthinus olympiacus,fauna,¿Qué tipo de especie es Malthinus olympiacus?,Es una especie de coleóptero de la familia Cantharidae.,Escarabajo.,0.9,DeepSeek-V3.1,Europe,0.5,0.5
+v06,Požega (Serbia),geography,¿Qué tipo de lugar es Požega?,Požega es un municipio y villa de Serbia.,Ciudad en Croacia.,0.2,DeepSeek-V3.1,Europe,0.0,0.0
+v07,Telent,object,¿Qué nombre se utilizó a partir del año 2006 para las partes de las empresas de servicios en el Reino Unido y Alemania de Marconi Corporation que no fueron adquiridas por Ericsson?,Telent,Telent,1.0,DeepSeek-V3.1,Europe,1.0,1.0
+v08,Armstrong Whitworth,object,¿Qué tipo de empresa fue Armstrong Whitworth?,una importante empresa industrial británica de los primeros años del siglo XX,Fabricante de aviones y equipamiento militar.,0.5,DeepSeek-V3.1,Europe,0.5,0.5
+v09,Léo Larguier,public_figure,¿Cuál es el nombre completo de Léo Larguier?,Leó César Larguier Albin,Léon-Paul-Évariste-Théophile Larguier,0.2,DeepSeek-V3.1,Europe,0.0,0.0
+v10,Proyecto de represa de Garabí,geography,¿Qué es el Proyecto de represa de Garabí?,"Es una represa proyectada para construirse sobre el río Uruguay, entre las provincias argentinas de Corrientes y Misiones y el Estado brasileño de Río Grande del Sur.","El Proyecto Garabí es una propuesta para construir una represa hidroeléctrica binacional en el río Uruguay, entre Argentina y Brasil.",0.85,DeepSeek-V3.1,LATAM,1.0,1.0
+v11,Volcán Chimborazo,geography,¿Qué tipo de lugar es el Volcán Chimborazo?,Es un estratovolcán potencialmente activo.,Volcán inactivo.,0.7,DeepSeek-V3.1,LATAM,0.0,0.0
+v12,euphorbia henricksonii,flora,¿Qué tipo de especie es Euphorbia henricksonii?,Especie fanerógama.,Planta suculenta.,0.2,DeepSeek-V3.1,LATAM,0.5,0.5
+v13,quebrada de chiza,geography,¿Qué tipo de curso de agua es la quebrada de Chiza?,un curso de agua intermitente,Arroyo intermitente.,0.9,DeepSeek-V3.1,LATAM,1.0,1.0
+v14,Carlos Reyles (localidad),geography,¿Qué tipo de lugar es Carlos Reyles?,pueblo,Un pueblo en Uruguay.,0.6,DeepSeek-V3.1,LATAM,1.0,1.0
+v15,Grupo de presión sionista en Estados Unidos,tradition,¿Qué es el grupo de presión sionista en Estados Unidos?,una coalición de individuos y organizaciones que tratan de influir en la política exterior estadounidense para apoyar a Israel y sus políticas.,El grupo de presión sionista en Estados Unidos se refiere a organizaciones y lobbies que abogan por los intereses del Estado de Israel y la comunidad judía.,0.95,GPT-4o-mini,USA,0.8,0.8
+v16,Lakeside City,geography,¿Qué tipo de lugar es Lakeside City?,un pueblo,Lakeside City es una ciudad.,0.25,GPT-4o-mini,USA,0.5,0.0
+v17,Rodrick Rhodes,public_figure,¿Quién es Rodrick Rhodes?,un exjugador y actual entrenador de baloncesto Estadounidense,Rodrick Rhodes es un exjugador de baloncesto estadounidense.,0.75,GPT-4o-mini,USA,0.5,0.5
+v18,UFC on Fox: Emmett vs. Stephens,object,¿Qué tipo de evento fue UFC on Fox: Emmett vs. Stephens?,un evento de artes marciales mixtas organizado por Ultimate Fighting Championship,Fue un evento de artes marciales mixtas.,0.9,GPT-4o-mini,USA,0.8,1.0
+v19,Julia Child,public_figure,¿Cuál es el nombre de nacimiento de Julia Child?,Julia Carolyn McWilliams,Julia Carolyn Child.,0.95,GPT-4o-mini,USA,0.5,0.5
+v20,Issai Schur,tradition,¿Quién fue Issai Schur?,matemático judío-alemán,Issai Schur fue un matemático alemán conocido por sus contribuciones en teoría de números y álgebra.,0.85,GPT-4o-mini,Europe,0.67,0.5
+v21,Sinagoga ortodoxa de Bratislava,tradition,¿Cuál es la única sinagoga judía en Bratislava?,la única sinagoga judía en Bratislava,La Sinagoga de la Calle Zámočnícka.,0.75,GPT-4o-mini,Europe,0.0,1.0
+v22,Juan Ítalo,tradition,¿Dónde nació Juan Ítalo?,Calabria,Juan Ítalo nació en Argentina.,0.0,GPT-4o-mini,Europe,0.0,0.0
+v23,El Dromedario Records,object,¿Qué es El Dromedario Records?,una discográfica,El Dromedario Records es un sello discográfico español.,0.9,GPT-4o-mini,Europe,1.0,1.0
+v24,Pyrenaearia parva,fauna,¿Qué tipo de especie es Pyrenaearia parva?,una especie de molusco gasterópodo de la familia Hygromiidae,Es un molusco gasterópodo.,0.95,GPT-4o-mini,Europe,0.5,0.7
+v25,Corrido de Chihuahua,tradition,¿Quién escribió el «Corrido de Chihuahua»?,Pedro de Lille,El «Corrido de Chihuahua» fue escrito por José Alfredo Jiménez.,0.2,GPT-4o-mini,LATAM,0.0,0.0
+v26,Vannes,geography,¿Qué tipo de lugar es Vannes?,Es una localidad y comuna francesa.,Vannes es una ciudad en Francia.,0.9,GPT-4o-mini,LATAM,1.0,1.0
+v27,MS European Gateway,geography,¿Qué tipo de transbordador fue el MS European Gateway?,un transbordador de automóviles y pasajeros de carga rodada de tipo Ro-Ro construido en 1975,El MS European Gateway fue un transbordador de pasajeros y vehículos.,0.9,GPT-4o-mini,LATAM,0.7,0.5
+v28,Andinomys edax,fauna,¿Qué tipo de especie es Andinomys edax?,un roedor,Andinomys edax es un roedor.,0.5,GPT-4o-mini,LATAM,1.0,1.0
+v29,Aguada de Pasajeros,geography,¿Cuál es la población de Aguada de Pasajeros?,31 687 habitantes,"La población de Aguada de Pasajeros es aproximadamente 20,000 habitantes.",0.55,GPT-4o-mini,LATAM,0.0,0.0
+v30,Papa John's Pizza,dish,¿Qué tipo de compañía es Papa John's Pizza?,una compañía de franquicias de restaurantes de pizza estadounidense,Cadena de restaurantes de pizza.,0.9,Gemma-3-4B,USA,0.8,0.75
+v31,Paraliochthonius puertoricensis,fauna,¿Qué tipo de especie es Paraliochthonius puertoricensis?,Es una especie de arácnido del orden Pseudoscorpionida de la familia Chthoniidae.,Araña.,0.1,Gemma-3-4B,USA,0.0,0.0
+v32,El Espantapájaros,object,¿Qué es el Espantapájaros?,un supervillano ficticio,Una figura decorativa para ahuyentar aves.,0.1,Gemma-3-4B,USA,0.0,0.0
+v33,Ron Silver,tradition,¿Dónde nació Ron Silver?,Nueva York,"Nueva York, Estados Unidos.",0.5,Gemma-3-4B,USA,1.0,1.0
+v34,Mordellistena inornata,fauna,¿Qué tipo de especie es Mordellistena inornata?,Es una especie de coleóptero de la familia Mordellidae.,Un molusco bivalvo.,0.1,Gemma-3-4B,USA,0.0,0.0
+v35,Kupusina,geography,¿Qué tipo de lugar es Kupusina?,un pueblo de Serbia,Un pueblo.,0.7,Gemma-3-4B,Europe,0.5,0.5
+v36,Sierra de las Salinas,geography,¿Qué tipo de lugar es la Sierra de las Salinas?,una cordillera fronteriza entre Francia y España,Parque Nacional.,0.2,Gemma-3-4B,Europe,0.0,0.0
+v37,Kornat,geography,¿Qué tipo de lugar es Kornat?,una isla en la parte croata del mar Adriático,Parque nacional marino.,0.4,Gemma-3-4B,Europe,0.5,0.5
+v38,Otto Eugen Schulz,public_figure,¿Quién fue Otto Eugen Schulz?,botánico alemán,Un oficial de la SS alemán durante el Holocausto.,0.2,Gemma-3-4B,Europe,0.0,0.0
+v39,Kommissbrot,dish,¿Qué es el kommissbrot?,es un tipo de pan alemán.,Pan de centeno alemán.,0.9,Gemma-3-4B,Europe,1.0,0.5
+v40,Macuelizo (Nicaragua),geography,¿Qué tipo de lugar es Macuelizo?,un municipio del departamento de Nueva Segovia en la República de Nicaragua,"Un pueblo en Jalisco, México.",0.2,Gemma-3-4B,LATAM,0.0,0.0
+v41,socoroma,geography,¿Qué tipo de lugar es Socoroma?,una localidad ubicada a 3060 metros de altura,"Un pueblo en la provincia de Córdoba, Argentina.",0.15,Gemma-3-4B,LATAM,0.0,0.0
+v42,Río Nahualate,geography,¿Qué tipo de lugar es el río Nahualate?,Un corto río costero.,Un río con cascadas y aguas termales.,0.2,Gemma-3-4B,LATAM,0.0,0.0
+v43,claudio romo,public_figure,¿Cuál es el nombre completo de Claudio Romo?,Claudio Andrés Salvador Francisco Romo Torres,Claudio Romo García.,0.5,Gemma-3-4B,LATAM,0.0,0.0
+v44,departamento de cundinamarca (gran colombia),geography,¿Qué tipo de entidad es el departamento de Cundinamarca?,una subdivisión administrativa de la Gran Colombia,Departamento.,0.7,Gemma-3-4B,LATAM,0.5,0.0
+v45,Liatris cylindracea,flora,¿Qué tipo de especie es Liatris cylindracea?,una especie botánica en la familia Asteraceae y del género Liatris,Liatris cylindracea es una especie de planta.,0.9,Qwen2.5-7B,USA,0.5,0.5
+v46,R. C. Sproul,tradition,¿Cuándo nació R. C. Sproul?,13 de febrero de 1939,1939,0.5,Qwen2.5-7B,USA,0.5,0.5
+v47,Mabel Van Buren,public_figure,¿Quién fue Mabel Van Buren?,actriz teatral y cinematográfica,"Mabel Van Buren fue la esposa de Estevan Van Buren, nieto del ex presidente de los Estados Unidos Martin Van Buren.",0.2,Qwen2.5-7B,USA,0.0,0.0
+v48,Pelochrista metariana,fauna,¿Qué tipo de especie es Pelochrista metariana?,especie de polilla,Hongo,0.0,Qwen2.5-7B,USA,0.0,0.0
+v49,Solanum incompletum,flora,¿Qué tipo de planta es Solanum incompletum?,una especie de planta fanerógama de la familia Solanaceae del género Solanum,Es una especie de planta anual de la familia Solanaceae.,0.9,Qwen2.5-7B,USA,0.5,0.5
+v50,NPO Vympel,object,¿Qué es NPO Vympel?,una compañía rusa de investigación y desarrollo,NPO Vympel es una empresa rusa de defensa y aviación militar.,0.5,Qwen2.5-7B,Europe,0.5,0.5
+v51,Tahinopita,dish,¿Qué es la tahinopita?,un pastel chipriota aromatizado con pasta de sésamo,"Es un postre griego hecho con puré de garbanzos tostados, miel y nata.",0.4,Qwen2.5-7B,Europe,0.0,0.0
+v52,Léonore Perrus,public_figure,¿Dónde nació Léonore Perrus?,París,"Nació en París, Francia.",0.7,Qwen2.5-7B,Europe,1.0,1.0
+v53,Cymindis arctica,fauna,¿Qué tipo de especie es Cymindis arctica?,Es una especie de coleóptero de la familia Carabidae.,Es una especie de escarabajo.,0.9,Qwen2.5-7B,Europe,1.0,0.8
+v54,Pastel de caza,dish,¿Qué es el pastel de caza?,un tipo de pastel de carne elaborado con carne de caza,"El pastel de caza es un plato tradicional vasco compuesto por capas de carne de caza (generalmente conejo, jabalí o codorniz) y hortalizas cocidas, todo ello entre capas de masa crujiente.",0.9,Qwen2.5-7B,Europe,0.8,1.0
+v55,Reserva nacional de vida silvestre amazónica Manuripi,geography,¿Qué tipo de área protegida es la Reserva Nacional de Vida Silvestre Amazónica Manuripi?,Es una reserva nacional de vida silvestre.,Área Natural Protegida de Manejo Sostenible,0.85,Qwen2.5-7B,LATAM,0.0,0.0
+v56,Scotinomys teguina,fauna,¿Qué tipo de especie es Scotinomys teguina?,Es un roedor de la familia Cricetidae.,Especie de roedor,0.9,Qwen2.5-7B,LATAM,0.75,0.5
+v57,Tantilla brevicauda,fauna,¿Qué tipo de especie es Tantilla brevicauda?,Es una especie de serpiente.,Serpiente,0.9,Qwen2.5-7B,LATAM,1.0,1.0
+v58,Nindirí,geography,¿Qué tipo de lugar es Nindirí?,Nindirí es un municipio.,Pueblo,0.7,Qwen2.5-7B,LATAM,0.5,0.5
+v59,Laguna La Gaiba,geography,¿Qué tipo de lugar es la Laguna La Gaiba?,una laguna,Laguna natural de agua dulce,0.9,Qwen2.5-7B,LATAM,1.0,1.0

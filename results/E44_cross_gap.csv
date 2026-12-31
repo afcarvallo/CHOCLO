@@ -1,0 +1,113 @@
+names,model,controls,reference,gap,p,n
+multiword,DeepSeek-V3.1,category,Europe,-9.063151388566942,8.657368357773341e-52,10487
+multiword,DeepSeek-V3.1,category,USA,-12.63506152956433,1.52239619331801e-98,10487
+multiword,DeepSeek-V3.1,+ frequency (OLMo-mix-1124),Europe,-7.584634080687592,2.0421413724234104e-29,10487
+multiword,DeepSeek-V3.1,+ frequency (OLMo-mix-1124),USA,-6.195900465335908,2.234397135817092e-20,10487
+multiword,DeepSeek-V3.1,+ frequency (Dolma v1.7),Europe,-7.494280142449488,3.410406569794765e-28,10487
+multiword,DeepSeek-V3.1,+ frequency (Dolma v1.7),USA,-5.380631023566375,5.128756618220893e-16,10487
+multiword,DeepSeek-V3.1,+ frequency (RedPajama),Europe,-6.836484272520628,1.6371777212071749e-31,10487
+multiword,DeepSeek-V3.1,+ frequency (RedPajama),USA,-5.029130583193201,1.912424308112908e-15,10487
+multiword,DeepSeek-V3.1,+ editions + frequency (OLMo-mix-1124),Europe,-3.3257504189565887,3.426294974749115e-07,10487
+multiword,DeepSeek-V3.1,+ editions + frequency (OLMo-mix-1124),USA,-1.4398080758586527,0.030662942175764818,10487
+multiword,DeepSeek-V3.1,+ editions + frequency (Dolma v1.7),Europe,-3.5292964611289084,7.756700585850365e-08,10487
+multiword,DeepSeek-V3.1,+ editions + frequency (Dolma v1.7),USA,-1.162189973763856,0.07481145875679766,10487
+multiword,DeepSeek-V3.1,+ editions + frequency (RedPajama),Europe,-3.693679415272494,6.00980068185603e-11,10487
+multiword,DeepSeek-V3.1,+ editions + frequency (RedPajama),USA,-1.095048968302217,0.08169734106637794,10487
+multiword,GPT-4o-mini,category,Europe,-6.973487461934567,9.687206406172515e-34,10487
+multiword,GPT-4o-mini,category,USA,-13.323626259532979,1.4018774175773364e-113,10487
+multiword,GPT-4o-mini,+ frequency (OLMo-mix-1124),Europe,-5.663425722834602,1.3689280667397814e-18,10487
+multiword,GPT-4o-mini,+ frequency (OLMo-mix-1124),USA,-6.0518657764787696,8.063268444360923e-21,10487
+multiword,GPT-4o-mini,+ frequency (Dolma v1.7),Europe,-5.394180239219009,7.536242537339269e-17,10487
+multiword,GPT-4o-mini,+ frequency (Dolma v1.7),USA,-5.177143128951696,7.342869148575011e-16,10487
+multiword,GPT-4o-mini,+ frequency (RedPajama),Europe,-4.688092360146984,4.4302141329173966e-17,10487
+multiword,GPT-4o-mini,+ frequency (RedPajama),USA,-5.0261562976207586,2.1626075222593143e-16,10487
+multiword,GPT-4o-mini,+ editions + frequency (OLMo-mix-1124),Europe,-2.194808254241438,0.0004869189208738841,10487
+multiword,GPT-4o-mini,+ editions + frequency (OLMo-mix-1124),USA,-2.4581885260214262,0.00015119882824724445,10487
+multiword,GPT-4o-mini,+ editions + frequency (Dolma v1.7),Europe,-2.161811757675937,0.0006100774285718113,10487
+multiword,GPT-4o-mini,+ editions + frequency (Dolma v1.7),USA,-1.9474802923533172,0.002178786900571536,10487
+multiword,GPT-4o-mini,+ editions + frequency (RedPajama),Europe,-2.0897358845184058,0.00011720138079131506,10487
+multiword,GPT-4o-mini,+ editions + frequency (RedPajama),USA,-2.0102549683346242,0.0009974697947081656,10487
+multiword,Gemma-3-4B,category,Europe,-2.7276628507588314,9.150804468655059e-09,10487
+multiword,Gemma-3-4B,category,USA,-5.685686047742081,1.5855576791108492e-31,10487
+multiword,Gemma-3-4B,+ frequency (OLMo-mix-1124),Europe,-1.7152145928988638,0.0015535557743132187,10487
+multiword,Gemma-3-4B,+ frequency (OLMo-mix-1124),USA,-1.349859875353975,0.012246689593295234,10487
+multiword,Gemma-3-4B,+ frequency (Dolma v1.7),Europe,-1.3742930899627344,0.013100203890539334,10487
+multiword,Gemma-3-4B,+ frequency (Dolma v1.7),USA,-1.1108025037813032,0.03925491149260956,10487
+multiword,Gemma-3-4B,+ frequency (RedPajama),Europe,-1.619595446198395,0.0006576026031656704,10487
+multiword,Gemma-3-4B,+ frequency (RedPajama),USA,-1.3237433960945275,0.010189184322529578,10487
+multiword,Gemma-3-4B,+ editions + frequency (OLMo-mix-1124),Europe,0.3073241618277423,0.57090983370584,10487
+multiword,Gemma-3-4B,+ editions + frequency (OLMo-mix-1124),USA,0.3580412145005985,0.5219431479629556,10487
+multiword,Gemma-3-4B,+ editions + frequency (Dolma v1.7),Europe,0.4979332589710231,0.36382557131341775,10487
+multiword,Gemma-3-4B,+ editions + frequency (Dolma v1.7),USA,0.42859639526691795,0.4355527808986661,10487
+multiword,Gemma-3-4B,+ editions + frequency (RedPajama),Europe,-0.10363729965526593,0.8258767320823273,10487
+multiword,Gemma-3-4B,+ editions + frequency (RedPajama),USA,0.1069190775461101,0.8403111963528755,10487
+multiword,Qwen2.5-7B,category,Europe,-1.8159307805756337,0.00012817641162972626,10487
+multiword,Qwen2.5-7B,category,USA,-4.798093883036242,7.025726847971772e-24,10487
+multiword,Qwen2.5-7B,+ frequency (OLMo-mix-1124),Europe,-1.7112185183884172,0.0014421399099956854,10487
+multiword,Qwen2.5-7B,+ frequency (OLMo-mix-1124),USA,-1.208272374505287,0.022917067840482523,10487
+multiword,Qwen2.5-7B,+ frequency (Dolma v1.7),Europe,-1.3969821436731704,0.01116247401286653,10487
+multiword,Qwen2.5-7B,+ frequency (Dolma v1.7),USA,-1.1087007555254242,0.03870954718819048,10487
+multiword,Qwen2.5-7B,+ frequency (RedPajama),Europe,-1.0129486089893625,0.03217867647268299,10487
+multiword,Qwen2.5-7B,+ frequency (RedPajama),USA,-1.1272925676515986,0.027094049962111896,10487
+multiword,Qwen2.5-7B,+ editions + frequency (OLMo-mix-1124),Europe,0.14338341226293538,0.7906060937726059,10487
+multiword,Qwen2.5-7B,+ editions + frequency (OLMo-mix-1124),USA,0.3532310131504435,0.52238723052114,10487
+multiword,Qwen2.5-7B,+ editions + frequency (Dolma v1.7),Europe,0.37046212705885073,0.4984706767549444,10487
+multiword,Qwen2.5-7B,+ editions + frequency (Dolma v1.7),USA,0.3441590496762177,0.5299356596264531,10487
+multiword,Qwen2.5-7B,+ editions + frequency (RedPajama),Europe,0.3643278183463027,0.43945370610609236,10487
+multiword,Qwen2.5-7B,+ editions + frequency (RedPajama),USA,0.17273034959025413,0.7437438483221693,10487
+all,DeepSeek-V3.1,category,Europe,-8.408497408423873,5.401731570786201e-52,12469
+all,DeepSeek-V3.1,category,USA,-12.3269951618678,4.296242099160459e-109,12469
+all,DeepSeek-V3.1,+ frequency (OLMo-mix-1124),Europe,-7.369835537849773,1.0479533159190418e-29,12469
+all,DeepSeek-V3.1,+ frequency (OLMo-mix-1124),USA,-7.93272362550056,9.909562194195162e-35,12469
+all,DeepSeek-V3.1,+ frequency (Dolma v1.7),Europe,-6.26857883251751,4.3699576041103105e-27,12469
+all,DeepSeek-V3.1,+ frequency (Dolma v1.7),USA,-6.866059509045588,2.1196420008722923e-32,12469
+all,DeepSeek-V3.1,+ frequency (RedPajama),Europe,-6.756036494948551,2.824521487895043e-34,12469
+all,DeepSeek-V3.1,+ frequency (RedPajama),USA,-7.301971472403492,3.5962893963839807e-35,12469
+all,DeepSeek-V3.1,+ editions + frequency (OLMo-mix-1124),Europe,-2.182860212560589,0.0003908975438225426,12469
+all,DeepSeek-V3.1,+ editions + frequency (OLMo-mix-1124),USA,-1.6036834485752687,0.009377007092816426,12469
+all,DeepSeek-V3.1,+ editions + frequency (Dolma v1.7),Europe,-2.4607570494595925,7.935482627142269e-06,12469
+all,DeepSeek-V3.1,+ editions + frequency (Dolma v1.7),USA,-1.1796251996564249,0.03520402744194012,12469
+all,DeepSeek-V3.1,+ editions + frequency (RedPajama),Europe,-2.873830041255199,4.215676847021778e-08,12469
+all,DeepSeek-V3.1,+ editions + frequency (RedPajama),USA,-1.5628207205372517,0.006304918223240429,12469
+all,GPT-4o-mini,category,Europe,-6.932893868808827,9.255375026218853e-39,12469
+all,GPT-4o-mini,category,USA,-13.490440995839137,3.5063521253633736e-136,12469
+all,GPT-4o-mini,+ frequency (OLMo-mix-1124),Europe,-6.4765151870666555,1.8811494700864909e-25,12469
+all,GPT-4o-mini,+ frequency (OLMo-mix-1124),USA,-8.782765927192685,3.73286210118657e-45,12469
+all,GPT-4o-mini,+ frequency (Dolma v1.7),Europe,-4.3587190570069385,4.830957562627314e-15,12469
+all,GPT-4o-mini,+ frequency (Dolma v1.7),USA,-7.061362235228402,4.4491882391754215e-36,12469
+all,GPT-4o-mini,+ frequency (RedPajama),Europe,-5.133469635207271,1.9351866728151599e-22,12469
+all,GPT-4o-mini,+ frequency (RedPajama),USA,-7.618636111821333,1.0169447707487894e-40,12469
+all,GPT-4o-mini,+ editions + frequency (OLMo-mix-1124),Europe,-1.9830579936680548,0.0008704656685012356,12469
+all,GPT-4o-mini,+ editions + frequency (OLMo-mix-1124),USA,-3.407538965745787,1.6253970374385325e-08,12469
+all,GPT-4o-mini,+ editions + frequency (Dolma v1.7),Europe,-1.0848073836058076,0.041389591976975885,12469
+all,GPT-4o-mini,+ editions + frequency (Dolma v1.7),USA,-2.2670356483633576,3.554830774864636e-05,12469
+all,GPT-4o-mini,+ editions + frequency (RedPajama),Europe,-1.7862084036879804,0.00039985062324149676,12469
+all,GPT-4o-mini,+ editions + frequency (RedPajama),USA,-2.773981556634069,6.458654371233853e-07,12469
+all,Gemma-3-4B,category,Europe,-2.929834200757241,3.413769002522312e-11,12469
+all,Gemma-3-4B,category,USA,-5.532675365059636,7.094937517677717e-34,12469
+all,Gemma-3-4B,+ frequency (OLMo-mix-1124),Europe,-2.1627946127648063,3.929236420829171e-05,12469
+all,Gemma-3-4B,+ frequency (OLMo-mix-1124),USA,-2.7743118225587953,1.4526392450468842e-07,12469
+all,Gemma-3-4B,+ frequency (Dolma v1.7),Europe,-1.5463068997632272,0.0011229840220215968,12469
+all,Gemma-3-4B,+ frequency (Dolma v1.7),USA,-2.222421481673165,3.319883486937152e-06,12469
+all,Gemma-3-4B,+ frequency (RedPajama),Europe,-2.135796205729664,1.8187287091081419e-06,12469
+all,Gemma-3-4B,+ frequency (RedPajama),USA,-2.488935083998545,2.8349167258642297e-07,12469
+all,Gemma-3-4B,+ editions + frequency (OLMo-mix-1124),Europe,0.8368219920508813,0.10395350386152848,12469
+all,Gemma-3-4B,+ editions + frequency (OLMo-mix-1124),USA,0.6005399951990876,0.25208879384547445,12469
+all,Gemma-3-4B,+ editions + frequency (Dolma v1.7),Europe,0.6240195798367949,0.17578700487397625,12469
+all,Gemma-3-4B,+ editions + frequency (Dolma v1.7),USA,0.7030335675858261,0.14122585809318242,12469
+all,Gemma-3-4B,+ editions + frequency (RedPajama),Europe,0.12250071704505319,0.7789400306132817,12469
+all,Gemma-3-4B,+ editions + frequency (RedPajama),USA,0.5073332502307145,0.29704705343423077,12469
+all,Qwen2.5-7B,category,Europe,-1.962008163944921,8.367965404812995e-06,12469
+all,Qwen2.5-7B,category,USA,-5.126511687919788,1.774977437029701e-30,12469
+all,Qwen2.5-7B,+ frequency (OLMo-mix-1124),Europe,-2.1118255020942036,4.7093062928559686e-05,12469
+all,Qwen2.5-7B,+ frequency (OLMo-mix-1124),USA,-2.6528812773560184,3.485129596488933e-07,12469
+all,Qwen2.5-7B,+ frequency (Dolma v1.7),Europe,-0.9510911572603457,0.04455993572738273,12469
+all,Qwen2.5-7B,+ frequency (Dolma v1.7),USA,-1.9453033157468556,4.066330872252627e-05,12469
+all,Qwen2.5-7B,+ frequency (RedPajama),Europe,-1.4410239036473909,0.0011501865644932704,12469
+all,Qwen2.5-7B,+ frequency (RedPajama),USA,-2.481535795727924,2.0299765183919591e-07,12469
+all,Qwen2.5-7B,+ editions + frequency (OLMo-mix-1124),Europe,0.6739187843419475,0.18706729142567036,12469
+all,Qwen2.5-7B,+ editions + frequency (OLMo-mix-1124),USA,0.4772799328459656,0.35908823359308106,12469
+all,Qwen2.5-7B,+ editions + frequency (Dolma v1.7),Europe,1.0758662059384132,0.01987364593705233,12469
+all,Qwen2.5-7B,+ editions + frequency (Dolma v1.7),USA,0.8352489462325867,0.08003580414365843,12469
+all,Qwen2.5-7B,+ editions + frequency (RedPajama),Europe,0.6508362964308726,0.13510479540137962,12469
+all,Qwen2.5-7B,+ editions + frequency (RedPajama),USA,0.3169446966134267,0.5130314257852718,12469

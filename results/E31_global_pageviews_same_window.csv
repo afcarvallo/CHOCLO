@@ -1,0 +1,127 @@
+entity_id,region,categoria,sitelinks,spanish,non_spanish,all_editions
+Europe|dish|Rojões à moda do Minho,Europe,dish,3.0,560,0,560
+Europe|dish|Azafrán de La Mancha,Europe,dish,1.0,183,0,183
+Europe|dish|Salsa ravigote,Europe,dish,16.0,140,66,206
+Europe|dish|Sopa de antruejo,Europe,dish,2.0,66,0,66
+Europe|dish|Sangría (bebida),Europe,dish,53.0,6674,12934,19608
+Europe|dish|Ribston Pippin,Europe,dish,7.0,36,1023,1059
+Europe|fauna|Neobisium casalei,Europe,fauna,5.0,5,6,11
+Europe|fauna|Acanthocinus hispanicus,Europe,fauna,9.0,7,27,34
+Europe|fauna|Neobisium juberthiei,Europe,fauna,5.0,2,0,2
+Europe|fauna|Potamon fluviatile,Europe,fauna,15.0,34,618,652
+Europe|fauna|Thanatus stepposus,Europe,fauna,7.0,4,0,4
+Europe|fauna|Rhizophagus oblongicollis,Europe,fauna,3.0,3,0,3
+Europe|flora|Haemomaster venezuelae,Europe,flora,11.0,9,59,68
+Europe|flora|Anori (Brasil),Europe,flora,30.0,10,649,659
+Europe|flora|Pyrrhulina spilota,Europe,flora,8.0,8,7,15
+Europe|flora|Fageda d'en Jordà,Europe,flora,8.0,583,788,1371
+Europe|flora|Monte de El Pardo,Europe,flora,12.0,1321,148,1469
+Europe|flora|Santa Isabel do Rio Negro,Europe,flora,31.0,60,93,153
+Europe|geography|Lalm,Europe,geography,13.0,16,34,50
+Europe|geography|Richard Dixon Oldham,Europe,geography,13.0,24,27,51
+Europe|geography|Stepney,Europe,geography,30.0,114,631,745
+Europe|geography|Lago Perućac,Europe,geography,15.0,25,557,582
+Europe|geography|Río Uh,Europe,geography,34.0,172,618,790
+Europe|geography|Budinščina,Europe,geography,22.0,6,427,433
+Europe|object|Johann Herwagen,Europe,object,4.0,9,136,145
+Europe|object|Ulysse Nardin,Europe,object,19.0,134,1359,1493
+Europe|object|Fertiberia,Europe,object,4.0,600,895,1495
+Europe|object|Oskar Binder,Europe,object,1.0,25,0,25
+Europe|object|Ford Valencia Body & Assembly,Europe,object,5.0,1173,1253,2426
+Europe|object|Ferrocarril de Exeter y Crediton,Europe,object,2.0,11,99,110
+Europe|public_figure|Augusto Del Noce,Europe,public_figure,7.0,168,3407,3575
+Europe|public_figure|Emmet Fox,Europe,public_figure,7.0,1251,4792,6043
+Europe|public_figure|Ludwig Wenzel Lachnith,Europe,public_figure,8.0,14,40,54
+Europe|public_figure|Sıla Şahin,Europe,public_figure,19.0,39,94,133
+Europe|public_figure|Juan Carlos Belgrano,Europe,public_figure,1.0,152,0,152
+Europe|public_figure|Luigi Luiggi,Europe,public_figure,6.0,148,9,157
+Europe|tradition|Jaume Botey,Europe,tradition,2.0,58,70,128
+Europe|tradition|Cromia,Europe,tradition,7.0,55,311,366
+Europe|tradition|Amador de Tucci,Europe,tradition,2.0,139,4,143
+Europe|tradition|Antecedentes históricos del Nuevo Testamento,Europe,tradition,12.0,183,3036,3219
+Europe|tradition|Jacques-André Naigeon,Europe,tradition,15.0,57,716,773
+Europe|tradition|Salomon Munk,Europe,tradition,15.0,29,101,130
+LATAM|dish|carapulcra,LATAM,dish,11.0,1703,1575,3278
+LATAM|dish|bizcochitos de grasa,LATAM,dish,1.0,187,0,187
+LATAM|dish|chahui,LATAM,dish,4.0,158,550,708
+LATAM|dish|tacos franceses,LATAM,dish,12.0,2988,17588,20576
+LATAM|dish|salsa habanera,LATAM,dish,1.0,223,0,223
+LATAM|dish|Quispiña,LATAM,dish,2.0,435,6,441
+LATAM|fauna|Sparganopseustis unipunctata,LATAM,fauna,3.0,3,1,4
+LATAM|fauna|Lagothrix cana,LATAM,fauna,24.0,131,798,929
+LATAM|fauna|Nemoria agenoria,LATAM,fauna,5.0,7,0,7
+LATAM|fauna|Lepturges macilentus,LATAM,fauna,10.0,3,9,12
+LATAM|fauna|Grammostola rosea,LATAM,fauna,22.0,2294,6949,9243
+LATAM|fauna|lampropeltis micropholis,LATAM,fauna,6.0,117,25,142
+LATAM|flora|Hibiscus striatus,LATAM,flora,6.0,73,115,188
+LATAM|flora|Echinopsis calorubra,LATAM,flora,5.0,12,45,57
+LATAM|flora|Aristolochia pentandra,LATAM,flora,8.0,39,22,61
+LATAM|flora|Armatocereus godingianus subsp. brevispinus,LATAM,flora,2.0,6,11,17
+LATAM|flora|tithonia tubaeformis,LATAM,flora,3.0,197,2,199
+LATAM|flora|Myrcia polyneura,LATAM,flora,7.0,5,5,10
+LATAM|geography|Kartabo,LATAM,geography,2.0,5,42,47
+LATAM|geography|Ariomma bondi,LATAM,geography,7.0,9,23,32
+LATAM|geography|Instituto de Meteorología (Cuba),LATAM,geography,4.0,144,42,186
+LATAM|geography|New Smyrna Beach,LATAM,geography,40.0,300,1141,1441
+LATAM|geography|Chaetodon litus,LATAM,geography,14.0,34,161,195
+LATAM|geography|Pintag,LATAM,geography,4.0,411,5,416
+LATAM|object|isabel parra,LATAM,object,12.0,5274,1217,6491
+LATAM|object|atilio boveri,LATAM,object,3.0,116,48,164
+LATAM|object|complejo pitrén,LATAM,object,1.0,215,0,215
+LATAM|object|Pinquillo,LATAM,object,9.0,634,189,823
+LATAM|object|apolinar hernández balcazar,LATAM,object,2.0,12,30,42
+LATAM|object|jeannette rodríguez,LATAM,object,7.0,7380,1134,8514
+LATAM|public_figure|luis bernardo oyarzún,LATAM,public_figure,2.0,183,13,196
+LATAM|public_figure|patricio escala,LATAM,public_figure,6.0,114,106,220
+LATAM|public_figure|carolina yrarrázabal,LATAM,public_figure,2.0,29,16,45
+LATAM|public_figure|claudio guzmán,LATAM,public_figure,3.0,1203,2617,3820
+LATAM|public_figure|daniel barros grez,LATAM,public_figure,1.0,221,0,221
+LATAM|public_figure|maría elvira piwonka,LATAM,public_figure,3.0,50,30,80
+LATAM|tradition|Celsa Iuit Moo,LATAM,tradition,3.0,31,40,71
+LATAM|tradition|20 años (álbum de Soledad Pastorutti),LATAM,tradition,1.0,102,0,102
+LATAM|tradition|Jorge Abbondanza,LATAM,tradition,3.0,50,51,101
+LATAM|tradition|Flor de capomo,LATAM,tradition,1.0,858,0,858
+LATAM|tradition|Apolinar Aguilar Velasco,LATAM,tradition,3.0,51,162,213
+LATAM|tradition|huamarí,LATAM,tradition,1.0,71,0,71
+USA|dish|Bennigan's,USA,dish,3.0,154,7143,7297
+USA|dish|Sabritas,USA,dish,6.0,5415,45,5460
+USA|dish|Taco placero,USA,dish,1.0,794,0,794
+USA|dish|Roadfood,USA,dish,3.0,13,400,413
+USA|dish|Pastel de Misisipi,USA,dish,13.0,77,82,159
+USA|dish|Tacos de canasta,USA,dish,3.0,2068,0,2068
+USA|fauna|Mordellistena suturella,USA,fauna,9.0,3,14,17
+USA|fauna|Pedilus lugubris,USA,fauna,6.0,3,0,3
+USA|fauna|Anaspis atrata,USA,fauna,7.0,7,34,41
+USA|fauna|Xestoblatta bananae,USA,fauna,4.0,4,0,4
+USA|fauna|Sparganothis tristriata,USA,fauna,4.0,1,1,2
+USA|fauna|Bavia aericeps,USA,fauna,10.0,8,83,91
+USA|flora|Sclerocactus wetlandicus,USA,flora,7.0,7,0,7
+USA|flora|Yucca brevifolia,USA,flora,34.0,1180,443,1623
+USA|flora|Cupressus pygmaea,USA,flora,5.0,43,253,296
+USA|flora|Echinocereus bonkerae,USA,flora,6.0,7,145,152
+USA|flora|Quercus lobata,USA,flora,15.0,94,44,138
+USA|flora|Platanthera blephariglottis,USA,flora,8.0,11,12,23
+USA|geography|Sierra Madre (California),USA,geography,45.0,85,267,352
+USA|geography|Royal Lakes (Illinois),USA,geography,24.0,6,27,33
+USA|geography|Orangeville (Illinois),USA,geography,25.0,7,77,84
+USA|geography|Meadows Place,USA,geography,29.0,37,59,96
+USA|geography|Beesleys Point,USA,geography,7.0,6,173,179
+USA|geography|Fairview (condado de Monmouth),USA,geography,16.0,3,146,149
+USA|object|Tim Cook,USA,object,69.0,23558,90380,113938
+USA|object|Cápsula del tiempo Yahoo!,USA,object,6.0,18,0,18
+USA|object|AMC+,USA,object,8.0,229,7605,7834
+USA|object|Jostens,USA,object,4.0,66,3474,3540
+USA|object|Men in Black: The Game,USA,object,4.0,52,0,52
+USA|object|Harmony Books,USA,object,4.0,20,332,352
+USA|public_figure|Leslie Hendrix,USA,public_figure,15.0,142,6500,6642
+USA|public_figure|Kyle Wiltjer,USA,public_figure,12.0,149,3137,3286
+USA|public_figure|Richie Incognito,USA,public_figure,6.0,62,3,65
+USA|public_figure|James McArthur (beisbolista),USA,public_figure,2.0,6,467,473
+USA|public_figure|Joe Cardona,USA,public_figure,7.0,78,7517,7595
+USA|public_figure|Ronnie Stanley,USA,public_figure,8.0,33,0,33
+USA|tradition|Alfred C. Kinsey,USA,tradition,53.0,1576,41996,43572
+USA|tradition|Dr. Luke,USA,tradition,28.0,2496,97496,99992
+USA|tradition|Michael Rabin (violinista),USA,tradition,14.0,75,1641,1716
+USA|tradition|Iglesia de San Gabriel (Manhattan),USA,tradition,2.0,34,0,34
+USA|tradition|Philip Kevin Paulson,USA,tradition,3.0,12,0,12
+USA|tradition|Jamie Hyneman,USA,tradition,31.0,4020,78035,82055

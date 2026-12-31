@@ -1,0 +1,17 @@
+model,predictor,r2,within_group_spearman
+DeepSeek-V3.1,page views + cat.x reg. (GBM),0.15346778255142535,0.25058289920188775
+DeepSeek-V3.1,coverage + cat.x reg. (GBM),0.2059548687973647,0.33632821559238385
+DeepSeek-V3.1,name surface + cat.x reg. (GBM),0.08833645209223773,0.0834951380148965
+DeepSeek-V3.1,page views + coverage + name + cat.x reg. (GBM),0.22682706793395813,0.36925503233467527
+GPT-4o-mini,page views + cat.x reg. (GBM),0.1744850727110152,0.2738816331485841
+GPT-4o-mini,coverage + cat.x reg. (GBM),0.21394151252230142,0.3383353820195379
+GPT-4o-mini,name surface + cat.x reg. (GBM),0.09826752271589989,0.08717167638709868
+GPT-4o-mini,page views + coverage + name + cat.x reg. (GBM),0.238584555257497,0.3752335135502463
+Gemma-3-4B,page views + cat.x reg. (GBM),0.13397807141494855,0.23437239545556632
+Gemma-3-4B,coverage + cat.x reg. (GBM),0.15912940267898867,0.27914606132476844
+Gemma-3-4B,name surface + cat.x reg. (GBM),0.06761553210706472,0.06904994147324184
+Gemma-3-4B,page views + coverage + name + cat.x reg. (GBM),0.18521336241351782,0.3222550695056853
+Qwen2.5-7B,page views + cat.x reg. (GBM),0.119593450346971,0.21075570086154438
+Qwen2.5-7B,coverage + cat.x reg. (GBM),0.15303423309385322,0.27793150009053086
+Qwen2.5-7B,name surface + cat.x reg. (GBM),0.06992632742029892,0.07923459412006251
+Qwen2.5-7B,page views + coverage + name + cat.x reg. (GBM),0.18109521589952537,0.3194044768337121

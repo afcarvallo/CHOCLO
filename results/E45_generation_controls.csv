@@ -1,0 +1,17 @@
+model,controls,reference,gap,p
+DeepSeek-V3.1,category + difficulty,Europe,-5.931808706258949,1.309627305926697e-129
+DeepSeek-V3.1,category + difficulty,USA,-9.058758476731358,9.078339664844393e-264
+DeepSeek-V3.1,"+ question/answer length, relations",Europe,-6.542708932998577,4.4266925046650064e-141
+DeepSeek-V3.1,"+ question/answer length, relations",USA,-9.41823970752699,5.2365813982926075e-256
+GPT-4o-mini,category + difficulty,Europe,-4.109604926414085,3.481828350056202e-66
+GPT-4o-mini,category + difficulty,USA,-9.80792878642421,0.0
+GPT-4o-mini,"+ question/answer length, relations",Europe,-4.941968388376071,2.5303869023356485e-86
+GPT-4o-mini,"+ question/answer length, relations",USA,-10.466419711874266,0.0
+Gemma-3-4B,category + difficulty,Europe,-1.676506035652804,5.11688896838461e-17
+Gemma-3-4B,category + difficulty,USA,-2.806241214366634,1.2768887137968567e-40
+Gemma-3-4B,"+ question/answer length, relations",Europe,-2.732577055603747,4.64613353381535e-39
+Gemma-3-4B,"+ question/answer length, relations",USA,-4.008623411278225,3.765191676660219e-74
+Qwen2.5-7B,category + difficulty,Europe,-1.503813420969181,4.5935182387723015e-14
+Qwen2.5-7B,category + difficulty,USA,-3.2902742412504304,7.088060297689063e-56
+Qwen2.5-7B,"+ question/answer length, relations",Europe,-2.2447910533967024,5.0452205430475815e-27
+Qwen2.5-7B,"+ question/answer length, relations",USA,-4.065772644586468,5.507140772987374e-77

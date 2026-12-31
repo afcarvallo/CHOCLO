@@ -1,0 +1,10 @@
+,triplets,triplets,triplets,relations,relations,relations,has_chain,has_chain,has_chain
+region,Europe,LATAM,USA,Europe,LATAM,USA,Europe,LATAM,USA
+categoria,,,,,,,,,
+dish,14.0,13.0,14.0,10.0,8.0,10.0,0.0,0.0,0.0
+fauna,4.0,11.0,4.0,4.0,8.0,4.0,0.0,0.0,0.0
+flora,13.0,9.0,14.0,9.0,7.0,10.0,0.0,0.0,0.0
+geography,14.0,14.0,14.0,10.0,10.0,10.0,0.0,0.0,0.0
+object,14.0,10.0,14.0,11.0,8.0,11.0,0.0,0.0,0.0
+public_figure,15.0,22.0,14.0,12.0,13.0,11.0,0.0,0.0,0.0
+tradition,15.0,14.0,14.0,12.0,10.0,12.0,0.0,0.0,0.0

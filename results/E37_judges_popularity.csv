@@ -1,0 +1,49 @@
+judge,model,controls,reference,gap,p
+GPT-5-mini (stored),DeepSeek-V3.1,category,Europe,-3.4650655173312037,1.6888379311288214e-68
+GPT-5-mini (stored),DeepSeek-V3.1,category,USA,-6.210563796180835,1.3260578012338946e-199
+GPT-5-mini (stored),DeepSeek-V3.1,category + page views,Europe,-5.8776529819749745,5.553056031721946e-201
+GPT-5-mini (stored),DeepSeek-V3.1,category + page views,USA,-8.38310195018513,0.0
+GPT-5-mini (stored),DeepSeek-V3.1,category + page views + coverage,Europe,-2.319044536022735,1.0179175831727785e-32
+GPT-5-mini (stored),DeepSeek-V3.1,category + page views + coverage,USA,-2.7206793139800625,6.289066060820708e-38
+Llama-3.3-70B,DeepSeek-V3.1,category,Europe,-5.797229034188839,2.6820238940467823e-122
+Llama-3.3-70B,DeepSeek-V3.1,category,USA,-8.916639910501804,1.5402716549030843e-252
+Llama-3.3-70B,DeepSeek-V3.1,category + page views,Europe,-9.107390573252863,0.0
+Llama-3.3-70B,DeepSeek-V3.1,category + page views,USA,-11.858707758914566,0.0
+Llama-3.3-70B,DeepSeek-V3.1,category + page views + coverage,Europe,-4.100786322865712,8.846309083318265e-67
+Llama-3.3-70B,DeepSeek-V3.1,category + page views + coverage,USA,-4.264599156429371,1.152620018671608e-59
+GPT-5-mini (stored),GPT-4o-mini,category,Europe,-1.4483854742601787,3.10548423414627e-13
+GPT-5-mini (stored),GPT-4o-mini,category,USA,-5.9204068283671525,2.9993263212612196e-176
+GPT-5-mini (stored),GPT-4o-mini,category + page views,Europe,-4.196794447246937,4.369510862045404e-105
+GPT-5-mini (stored),GPT-4o-mini,category + page views,USA,-8.443600110704264,0.0
+GPT-5-mini (stored),GPT-4o-mini,category + page views + coverage,Europe,-0.9558135968633805,9.984668855021464e-07
+GPT-5-mini (stored),GPT-4o-mini,category + page views + coverage,USA,-3.3216352169697494,6.793435067066685e-54
+Llama-3.3-70B,GPT-4o-mini,category,Europe,-3.987747993397207,1.1802721392744137e-61
+Llama-3.3-70B,GPT-4o-mini,category,USA,-9.68635872893384,2.6181522133130667e-300
+Llama-3.3-70B,GPT-4o-mini,category + page views,Europe,-7.594216841534013,8.140320387578173e-235
+Llama-3.3-70B,GPT-4o-mini,category + page views,USA,-12.890001414663713,0.0
+Llama-3.3-70B,GPT-4o-mini,category + page views + coverage,Europe,-2.9627188235830806,2.7638351080570178e-37
+Llama-3.3-70B,GPT-4o-mini,category + page views + coverage,USA,-6.183609939945706,1.0713300563048878e-124
+GPT-5-mini (stored),Gemma-3-4B,category,Europe,-0.17532143813711246,0.3567926199018372
+GPT-5-mini (stored),Gemma-3-4B,category,USA,-2.5116353943345695,2.205580755632048e-37
+GPT-5-mini (stored),Gemma-3-4B,category + page views,Europe,-2.5163455796952303,1.1514788059844676e-41
+GPT-5-mini (stored),Gemma-3-4B,category + page views,USA,-4.701637386066495,9.100194698128936e-129
+GPT-5-mini (stored),Gemma-3-4B,category + page views + coverage,Europe,-0.13153238923927182,0.49468785194192
+GPT-5-mini (stored),Gemma-3-4B,category + page views + coverage,USA,-0.9640238283188651,4.905781538603071e-06
+Llama-3.3-70B,Gemma-3-4B,category,Europe,-1.6608294718669039,1.5264739801259272e-16
+Llama-3.3-70B,Gemma-3-4B,category,USA,-2.792413218735549,8.75435998525688e-40
+Llama-3.3-70B,Gemma-3-4B,category + page views,Europe,-4.2205886146952745,2.911796480048164e-101
+Llama-3.3-70B,Gemma-3-4B,category + page views,USA,-5.049300663106018,8.140376681768678e-131
+Llama-3.3-70B,Gemma-3-4B,category + page views + coverage,Europe,-1.559070804784318,1.6640294544540446e-14
+Llama-3.3-70B,Gemma-3-4B,category + page views + coverage,USA,-1.3152964205527213,3.6996416306322177e-09
+GPT-5-mini (stored),Qwen2.5-7B,category,Europe,-0.03412839093927375,0.856375838842715
+GPT-5-mini (stored),Qwen2.5-7B,category,USA,-2.3304275918798347,7.321325198241343e-33
+GPT-5-mini (stored),Qwen2.5-7B,category + page views,Europe,-2.080824045828237,5.105931348987798e-29
+GPT-5-mini (stored),Qwen2.5-7B,category + page views,USA,-4.251259988698002,1.0714827454393755e-105
+GPT-5-mini (stored),Qwen2.5-7B,category + page views + coverage,Europe,0.39079020082867744,0.04195451592525495
+GPT-5-mini (stored),Qwen2.5-7B,category + page views + coverage,USA,-0.3539898478314487,0.0924845749785394
+Llama-3.3-70B,Qwen2.5-7B,category,Europe,-1.4501779716297738,5.256246279574199e-13
+Llama-3.3-70B,Qwen2.5-7B,category,USA,-3.2430403243771035,1.3134656042113586e-53
+Llama-3.3-70B,Qwen2.5-7B,category + page views,Europe,-3.5216866199165056,4.929934723782547e-69
+Llama-3.3-70B,Qwen2.5-7B,category + page views,USA,-5.115402984432333,1.7136112642696427e-130
+Llama-3.3-70B,Qwen2.5-7B,category + page views + coverage,Europe,-0.5095371507889561,0.013584766780522728
+Llama-3.3-70B,Qwen2.5-7B,category + page views + coverage,USA,-0.8594128738327209,0.00015062901406135467
