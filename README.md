@@ -30,7 +30,7 @@ data/
                        Llama-3.3-70B-Instruct) on a stratified subsample and on the 120 human-rated answers
 code/                  analysis scripts (Python 3.10) and the annotation app
   gpu_probe/           hidden-state probes of Gemma-3-4B and Qwen2.5-7B (needs a GPU), with its input bundle
-results/               CSV outputs behind every table and figure in the paper (E0-E47)
+results/               CSV outputs behind every table and figure in the paper (E0-E50)
   E36_llama_full_scores.csv.gz  scores of the main judge, Llama-3.3-70B-Instruct (temperature 0), for all
                        questions and models; joined on model, region, entity_id (region|category|entity), question
 ```
@@ -80,6 +80,7 @@ outputs behind the paper are in `results/`.
 | E40, E43, E44 | `infinigram_counts.py`, `infinigram_analysis.py`, `infinigram_cross_corpus.py` | pre-training frequency |
 | E41 | `language_eval.py` | the same questions asked in Spanish and English |
 | E45 | `control_analyses.py` | matched comparison, generation statistics, embedding signal |
+| E50 | `link_counts.py`, `pagerank_analysis.py` | PageRank and incoming links in Wikipedia vs. entity scores |
 
 The hidden-state probe runs on a GPU machine: `python gpu_probe/extract_hidden.py --model google/gemma-3-4b-it --tag gemma`
 followed by `python gpu_probe/probe_hidden.py --tag gemma --target Gemma-3-4B` (and the same with
@@ -102,3 +103,6 @@ similarity · `score_gpt` GPT-5-mini judge score (graded 0-1; see *LLM judges* f
 ## License
 
 Data (Q/A pairs, triplets, model outputs, scores, annotations): CC BY-SA 4.0, since the Q/A pairs derive from Wikipedia text (CC BY-SA). Code: MIT.
+
+`results/E50_pagerank_entities.csv` is an extract (CHOCLO items only) of the [danker](https://github.com/athalhammer/danker) PageRank
+dataset by Andreas Thalhammer and Jörn Hees, release 2026-12-11, all Wikipedia editions, CC BY-SA 3.0.
